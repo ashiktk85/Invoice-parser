@@ -1,0 +1,117 @@
+{
+    "invoiceNumber": "RE132261",
+    "orderNumber": "AU120387",
+    "invoiceDate": "10.10.2025",
+    "customer": {
+      "name": "Nah und Gut Trischler",
+      "address": null
+    },
+    "items": [
+      {
+        "position": 1,
+        "quantity": "Stück",
+        "articleNumber": "FV-CANDYP01",
+        "name": "Candy Pop Popcorn - M&M's Minis - 28g [US]",
+        "netTotal": "8,00",
+        "mwst": "7%",
+        "unitPrice": "1,00",
+        "grossTotal": "8,56"
+      },
+      {
+        "position": 2,
+        "quantity": "Stück",
+        "articleNumber": "FV-CANDYP02",
+        "name": "Candy Pop Popcorn - Oreo - 28g [US]",
+        "netTotal": "8,00",
+        "mwst": "7%",
+        "unitPrice": "1,00",
+        "grossTotal": "8,56"
+      },
+      {
+        "position": 3,
+        "quantity": "Stk",
+        "articleNumber": "FV-CRACK01",
+        "name": "Crackzel - Garlic Bread - 85g [NL]",
+        "netTotal": "19,68",
+        "mwst": "7%",
+        "unitPrice": "0,82",
+        "grossTotal": "21,06"
+      },
+      {
+        "position": 9,
+        "quantity": "Stück",
+        "articleNumber": "FV-ROYAL04",
+        "name": "Royal Family - Mochi - Vanilla Creme - 120g [NL]",
+        "netTotal": "24,60",
+        "mwst": "7%",
+        "unitPrice": "2,05",
+        "grossTotal": "26,32"
+      },
+      {
+        "position": 12,
+        "quantity": "Stück",
+        "articleNumber": "FV-ROYAL08",
+        "name": "Royal Family - Mochi - Chocolate - 120g [NL]",
+        "netTotal": "24,60",
+        "mwst": "7%",
+        "unitPrice": "2,05",
+        "grossTotal": "26,32"
+      },
+      {
+        "position": 13,
+        "quantity": "Stück",
+        "articleNumber": "FV-SQUID03",
+        "name": "Squid Game - Butter Kekse - 140g [PL]",
+        "netTotal": "56,40",
+        "mwst": "7%",
+        "unitPrice": "2,35",
+        "grossTotal": "60,35"
+      },
+      {
+        "position": 14,
+        "quantity": "Stück",
+        "articleNumber": "FV-SQUID04",
+        "name": "Squid Game - Vanille Kekse - 140g [PL]",
+        "netTotal": "56,40",
+        "mwst": "7%",
+        "unitPrice": "2,35",
+        "grossTotal": "60,35"
+      },
+      {
+        "position": 15,
+        "quantity": "Stück",
+        "articleNumber": "FV-TAKIS03",
+        "name": "Takis Chips - Dragon Sweet Chili - 100g [USA]",
+        "netTotal": "24,30",
+        "mwst": "7%",
+        "unitPrice": "1,35",
+        "grossTotal": "26,00"
+      },
+      {
+        "position": 16,
+        "quantity": "Stück",
+        "articleNumber": "FV-ZOMBIE06",
+        "name": "Zombie Body Partz - Xtreme Sours - 12x35g [TR]",
+        "netTotal": "8,00",
+        "mwst": "7%",
+        "unitPrice": "8,00",
+        "grossTotal": "8,56"
+      },
+      {
+        "position": 17,
+        "quantity": "Stück",
+        "articleNumber": "FV-DRPEP02",
+        "name": "Dr Pepper - Blackberry - 355ml [USA]",
+        "netTotal": "11,40",
+        "mwst": "19%",
+        "unitPrice": "0,95",
+        "grossTotal": "13,57"
+      }
+    ],
+    "totals": {
+      "netTotal": "417,18 €",
+      "gst19": "2,74 €",
+      "gst7": "28,19 €",
+      "grossTotal": "448,11 €"
+    }
+  }

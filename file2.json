@@ -1,0 +1,197 @@
+{
+    "invoiceNumber": "RE132495",
+    "orderNumber": "AU120603",
+    "invoiceDate": "21.10.2025",
+    "customer": {
+      "name": "Daniel Bartel e. K. Edeka Kaufhaus",
+      "address": null
+    },
+    "items": [
+      {
+        "position": 1,
+        "quantity": "24 Stk",
+        "articleNumber": "FV-CRACK04",
+        "name": "Crackzel - Sweet Cocoa - 85g [NL]",
+        "netTotal": "19,68",
+        "mwst": "7%",
+        "unitPrice": "0,82",
+        "grossTotal": "21,06"
+      },
+      {
+        "position": 2,
+        "quantity": "24 Stück",
+        "articleNumber": "FV-FROSTB01",
+        "name": "Frosty Bites - Gummy Watermelon - Freeze Dried Candy - 50g [DE]",
+        "netTotal": "34,80",
+        "mwst": "7%",
+        "unitPrice": "1,45",
+        "grossTotal": "37,24"
+      },
+      {
+        "position": 3,
+        "quantity": "24 Stück",
+        "articleNumber": "FV-FROSTB02",
+        "name": "Frosty Bites - Gummy Worms - Freeze Dried Candy - 50g [DE]",
+        "netTotal": "34,80",
+        "mwst": "7%",
+        "unitPrice": "1,45",
+        "grossTotal": "37,24"
+      },
+      {
+        "position": 4,
+        "quantity": "24 Stück",
+        "articleNumber": "FV-FROSTB03",
+        "name": "Frosty Bites - Gummy Peach Rings - Freeze Dried Candy - 50g [DE]",
+        "netTotal": "34,80",
+        "mwst": "7%",
+        "unitPrice": "1,45",
+        "grossTotal": "37,24"
+      },
+      {
+        "position": 5,
+        "quantity": "24 Stück",
+        "articleNumber": "FV-FROSTB07",
+        "name": "Frosty Bites - Rainbow Sour Candy - Freeze Dried Candy - 50g [DE]",
+        "netTotal": "31,68",
+        "mwst": "7%",
+        "unitPrice": "1,32",
+        "grossTotal": "33,90"
+      },
+      {
+        "position": 6,
+        "quantity": "24 Stück",
+        "articleNumber": "FV-FROSTB08",
+        "name": "Frosty Bites - Rainbow Sweets Candy - Freeze Dried Candy - 50g [DE]",
+        "netTotal": "31,68",
+        "mwst": "7%",
+        "unitPrice": "1,32",
+        "grossTotal": "33,90"
+      },
+      {
+        "position": 7,
+        "quantity": "12 Stück",
+        "articleNumber": "FV-ROYAL01",
+        "name": "Royal Family - Mochi - Creamy Coconut - 120g [NL]",
+        "netTotal": "24,60",
+        "mwst": "7%",
+        "unitPrice": "2,05",
+        "grossTotal": "26,32"
+      },
+      {
+        "position": 8,
+        "quantity": "12 Stück",
+        "articleNumber": "FV-ROYAL03",
+        "name": "Royal Family - Mochi - Tiramisu & Creme - 120g [NL]",
+        "netTotal": "24,60",
+        "mwst": "7%",
+        "unitPrice": "2,05",
+        "grossTotal": "26,32"
+      },
+      {
+        "position": 9,
+        "quantity": "12 Stück",
+        "articleNumber": "FV-ROYAL04",
+        "name": "Royal Family - Mochi - Vanilla Creme - 120g [NL]",
+        "netTotal": "24,60",
+        "mwst": "7%",
+        "unitPrice": "2,05",
+        "grossTotal": "26,32"
+      },
+      {
+        "position": 10,
+        "quantity": "12 Stück",
+        "articleNumber": "FV-ROYAL05",
+        "name": "Royal Family - Mochi - Strawberry Cheese Cake - 120g [NL]",
+        "netTotal": "24,60",
+        "mwst": "7%",
+        "unitPrice": "2,05",
+        "grossTotal": "26,32"
+      },
+      {
+        "position": 11,
+        "quantity": "12 Stück",
+        "articleNumber": "FV-ROYAL07",
+        "name": "Royal Family - Mochi - Maple Pancake - 120g [NL]",
+        "netTotal": "24,60",
+        "mwst": "7%",
+        "unitPrice": "2,05",
+        "grossTotal": "26,32"
+      },
+      {
+        "position": 12,
+        "quantity": "12 Stück",
+        "articleNumber": "FV-ROYAL08",
+        "name": "Royal Family - Mochi - Chocolate - 120g [NL]",
+        "netTotal": "24,60",
+        "mwst": "7%",
+        "unitPrice": "2,05",
+        "grossTotal": "26,32"
+      },
+      {
+        "position": 13,
+        "quantity": "12 Stück",
+        "articleNumber": "FV-ROYAL09",
+        "name": "Royal Family - Mochi - Mint Chocolate Chip - 120g [NL]",
+        "netTotal": "24,60",
+        "mwst": "7%",
+        "unitPrice": "2,05",
+        "grossTotal": "26,32"
+      },
+      {
+        "position": 14,
+        "quantity": "24 Stück",
+        "articleNumber": "FV-DRPEP02",
+        "name": "Dr Pepper - Blackberry - 355ml [USA]",
+        "netTotal": "22,80",
+        "mwst": "19%",
+        "unitPrice": "0,95",
+        "grossTotal": "27,13"
+      },
+      {
+        "position": 15,
+        "quantity": "24 Stück",
+        "articleNumber": "FV-DRPEP05",
+        "name": "Dr Pepper - Cream Soda - 355ml [USA]",
+        "netTotal": "22,80",
+        "mwst": "19%",
+        "unitPrice": "0,95",
+        "grossTotal": "27,13"
+      },
+      {
+        "position": 16,
+        "quantity": "24 Stück",
+        "articleNumber": "FV-FANTA03",
+        "name": "Fanta - Jasmine Peach Asia - 330ml [CN]",
+        "netTotal": "22,80",
+        "mwst": "19%",
+        "unitPrice": "0,95",
+        "grossTotal": "27,13"
+      },
+      {
+        "position": 17,
+        "quantity": "15 Stück",
+        "articleNumber": "FV-FRESH10",
+        "name": "Fresh - DoQu - Bubble Boom - 330ml [DE]",
+        "netTotal": "12,75",
+        "mwst": "19%",
+        "unitPrice": "0,85",
+        "grossTotal": "15,17"
+      },
+      {
+        "position": 18,
+        "quantity": "24 Stück",
+        "articleNumber": "FV-FRESH11",
+        "name": "Fresh - Peach - 330ml [DE]",
+        "netTotal": "20,40",
+        "mwst": "19%",
+        "unitPrice": "0,85",
+        "grossTotal": "24,28"
+      }
+    ],
+    "totals": {
+      "netTotal": "488,94 €",
+      "gst19": "24,57 €",
+      "gst7": "25,17 €",
+      "grossTotal": "538,68 €"
+    }
+  }
